@@ -1,1 +1,20 @@
-node_modules
+# Ignorer le dossier des modules Node.js
+node_modules/
+
+# Ignorer le dossier de build (vite ou react-scripts)
+build/
+dist/
+
+# Ignorer les fichiers d'environnement
+.env
+
+# Ignorer les dossiers de config d'éditeurs
+.vscode/
+.vs/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
