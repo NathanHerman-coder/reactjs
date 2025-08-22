@@ -11,7 +11,7 @@ dist/
 # Ignorer les dossiers de config d'éditeurs
 .vscode/
 .vs/
-
+/node_modules
 # Fichiers système
 .DS_Store
 Thumbs.db
